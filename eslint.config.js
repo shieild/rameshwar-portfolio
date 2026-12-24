@@ -15,5 +15,5 @@ export default defineConfig([
     },
     rules: { 'no-unused-vars': ['error', { varsIgnorePattern: '^[A-Z]' }] },
   },
-  { files: ['*.js', 'tests/**/*.js', 'scripts/**/*.js'], languageOptions: { globals: globals.node } },
+  { files: ['*.js', 'tests/**/*.js', 'scripts/**/*.js'], languageOptions: { globals: { ...globals.node, ...globals.browser } } },
 ])

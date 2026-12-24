@@ -7,7 +7,8 @@
     "build": "vite build",
     "preview": "vite preview",
     "lint": "eslint .",
-    "assets": "node scripts/assets.js"
+    "assets": "node scripts/assets.js",
+    "test": "playwright test"
   },
   "type": "module",
   "private": true,
