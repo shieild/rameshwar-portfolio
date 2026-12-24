@@ -27,7 +27,6 @@ export const profile = {
 export const projects = [
   {
     name: 'Campus Help Desk',
-    image: 'campus',
     description: 'A ticketing app for reporting campus equipment issues. Volunteers can claim, track and resolve requests by location.',
     detail: 'I used atomic SQL updates to prevent two volunteers from claiming the same ticket, and AI coding agents to help with planning, implementation and testing.',
     stack: ['JavaScript', 'SQL', 'REST APIs', 'Vercel'],
@@ -36,7 +35,6 @@ export const projects = [
   {
     name: 'EDITH',
     subtitle: 'AI-Powered PDF Chatbot',
-    image: 'edith',
     description: 'A document assistant that answers questions using passages from uploaded PDFs. It uses retrieval-augmented generation to ground each answer in the source text.',
     detail: 'I rebuilt EDITH with OpenAI Codex, connecting a Streamlit chat interface to PDF text extraction, chunking, embeddings and context retrieval.',
     stack: ['Python', 'Streamlit', 'RAG', 'LLM Integration', 'OpenAI Codex'],
@@ -45,7 +43,6 @@ export const projects = [
   },
   {
     name: 'SolarSmart AI',
-    image: 'solar',
     status: 'In development',
     description: 'A rooftop solar recommendation tool that uses building footprints and local solar data to estimate capacity, annual electricity generation and savings.',
     detail: 'I integrated PVGIS and OpenStreetMap and added estimates for installation costs, payback time and carbon emissions avoided.',

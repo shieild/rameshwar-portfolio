@@ -47,14 +47,14 @@ try {
   await page.pdf({ path: 'public/' + resume, format: 'A4', tagged: true,
     margin: { top: '10mm', bottom: '10mm', left: '13mm', right: '13mm' } })
 
-  const image = async file => 'data:image/webp;base64,' + await readFile('public/' + file + '.webp', 'base64')
+  const portrait = await readFile('public/portrait.webp', 'base64')
   await page.setContent(base + `<style>
-    body {background:#edf6ff url(${await image('pune')}) no-repeat right bottom;background-size:940px}
+    body {background:#f6f8fb}
     img {width:178px;border-radius:50%;border:7px solid white;box-shadow:0 6px 30px #284f7d20}
-    main {padding:80px;background:linear-gradient(100deg,#f6faff 28%,transparent 80%);height:630px;box-sizing:border-box}
+    main {display:flex;flex-direction:column;align-items:center;justify-content:center;height:630px}
     h1 {margin:24px 0 6px;font-size:66px;letter-spacing:-3px}
     p {font-size:32px;font-weight:550;color:#1648a8}
-    </style><main><img src="${await image('portrait')}"><h1>${name}</h1><p>${role}</p></main>`)
+    </style><main><img src="data:image/webp;base64,${portrait}"><h1>${name}</h1><p>${role}</p></main>`)
   await page.evaluate(() => document.fonts.ready)
   await page.screenshot({ path: 'public/preview.png' })
 } finally {
