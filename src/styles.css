@@ -34,7 +34,7 @@ a, button, summary { transition: color .18s, background .18s, border-color .18s,
 .skip:focus { top: 10px }
 .topbar { background: var(--paper); border-bottom: 1px solid var(--line); position:sticky; top:0; z-index:10 }
 .topbar .shell { height: 72px }
-.brand { font-size: 30px; font-weight: 850; letter-spacing: -.075em; line-height: 1 }
+.brand { font-size: 30px; font-weight: 850; letter-spacing: -.055em; line-height: 1 }
 .brand span { color: var(--accent) }
 nav { display:flex; align-items:stretch; height:100%; gap:clamp(20px,2.65vw,38px); margin-left:6% }
 nav a { display:grid; align-items:center; position:relative; color:var(--body); font-size:14px; font-weight:550 }
@@ -189,7 +189,7 @@ footer { padding-block:30px; font-size:13px; color:var(--muted) }
   .project .tags { clear:both }
   .project p { font-size:13.5px }
   h3 { font-size:15px }
-  .role span { display:none }
+  .role span { display:block; font-size:0; height:0 }
   .role { max-width:245px }
 }
 @media (max-width:380px) {
@@ -201,4 +201,24 @@ footer { padding-block:30px; font-size:13px; color:var(--muted) }
 @media (prefers-reduced-motion: reduce) {
   :root { scroll-behavior:auto }
   * { transition:none !important }
+}
+
+.topbar .share { height:40px; font-size:13.5px; padding-inline:15px }
+.feedback:not(:empty) {
+  position:fixed; bottom:24px; left:50%; transform:translateX(-50%); color:var(--paper); background:var(--ink);
+  padding:12px 18px; border-radius:12px; box-shadow:0 8px 24px #132d5220; white-space:nowrap;
+}
+dialog { margin:auto; color:var(--ink); width:min(440px,92%) }
+dialog::backdrop { background:#09132577 }
+dialog input { border:1px solid var(--line) }
+[data-theme="dark"] {
+  color-scheme:dark;
+  --paper:#152030; --bg:#0d1521; --ink:#f1f6ff; --body:#c7d4e9; --muted:#a5b6cf;
+  --accent:#8ab4ff; --chip:#1e3151; --line:#2b3a50; --cover:#192b44;
+}
+[data-theme="dark"] .hero::before { filter:invert(1) hue-rotate(180deg) saturate(1.3); mix-blend-mode:screen; opacity:.65 }
+[data-theme="dark"] .status { color:#78e6bc; background:#123c35; border-color:#205449 }
+[data-theme="dark"] .network[href*="linkedin"] svg:first-child { color:#64b2ff }
+@media (max-width:400px) {
+  .topbar .share { padding-inline:10px; font-size:12px; gap:6px }
 }

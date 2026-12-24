@@ -1,4 +1,5 @@
 import { ArrowUp, Award, CodeXml, FolderOpen, GraduationCap, UserRound } from 'lucide-react'
+import Controls from './Controls'
 import Header from './Header'
 import { Hero, Sidebar } from './Profile'
 import Projects, { Tags } from './Projects'
@@ -9,7 +10,7 @@ export default function App() {
   return (
     <>
       <a className="skip" href="#about">Skip to content</a>
-      <Header />
+      <Header><Controls /></Header>
       <main className="shell">
         <Hero />
         <div className="layout">
