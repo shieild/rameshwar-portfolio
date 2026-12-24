@@ -1,0 +1,17 @@
+node_modules/
+dist/
+coverage/
+playwright-report/
+test-results/
+.env*
+*.local
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.pdf
+!public/Rameshwar-Naikwade-Resume.pdf
+*.pem
+*.key
+.scratch/
