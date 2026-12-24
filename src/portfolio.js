@@ -55,7 +55,7 @@ export const skills = {
   Frontend: ['HTML', 'CSS', 'React.js', 'Tailwind CSS', 'Streamlit'],
   Backend: ['Node.js', 'Express.js', 'FastAPI', 'REST APIs'],
   Databases: ['MongoDB', 'SQL'],
-  'AI and LLMs': ['RAG', 'LLM Integration', 'Embeddings', 'Context Retrieval'],
+  'AI and LLMs': ['RAG'],
   'Developer tools': ['Git', 'GitHub', 'VS Code', 'Postman', 'OpenAI Codex'],
   Deployment: ['Vercel', 'Streamlit Community Cloud'],
   'Core concepts': ['DSA', 'OOP', 'DBMS', 'Operating Systems', 'Computer Networks'],
